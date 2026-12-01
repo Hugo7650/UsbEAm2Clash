@@ -59,9 +59,16 @@ jobs:
 
           SING_BOX_DIR="sing-box-${SING_BOX_VERSION}-linux-amd64"
           SING_BOX_ARCHIVE="${SING_BOX_DIR}.tar.gz"
-          wget -q "https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/${SING_BOX_ARCHIVE}"
-          tar -xzf "$SING_BOX_ARCHIVE"
-          sudo mv $SING_BOX_DIR/sing-box /usr/local/bin/sing-box
+          TMP_DIR="$(mktemp -d "${RUNNER_TEMP}/sing-box.XXXXXX")"
+
+          DOWNLOAD_URL="https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/${SING_BOX_ARCHIVE}"
+          echo "Downloading sing-box from: $DOWNLOAD_URL"
+          wget -q "$DOWNLOAD_URL" -O "$TMP_DIR/$SING_BOX_ARCHIVE"
+          tar -xzf "$TMP_DIR/$SING_BOX_ARCHIVE" -C "$TMP_DIR"
+
+          sudo install -m 755 \
+            "$TMP_DIR/$SING_BOX_DIR/sing-box" \
+            /usr/local/bin/sing-box
 
           echo "Installed Sing-box version:"
           sing-box version
