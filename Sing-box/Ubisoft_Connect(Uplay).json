@@ -15,9 +15,11 @@
         "ubistatic3-a.akamaihd.net",
         "ubisoft-avatars.akamaized.net",
         "public-ubiservices.ubi.com",
+        "dd.ubisoft.com",
+        "ecom-cdn.ubi.com",
+        "ecom-cdn-dev.ubi.com",
         "store.ubisoft.com",
-        "connect.ubisoft.com",
-        "ubiservices.cdn.ubi.com"
+        "store.ubi.com"
       ]
     }
   ]

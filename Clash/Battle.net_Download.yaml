@@ -1,7 +1,16 @@
 payload:
 - bnetcmsus-a.akamaihd.net
 - bnetproduct-a.akamaihd.net
+- bnetstorefront.akamaized.net
+- blz-contentstack-images.akamaized.net
+- forge.akamaized.net
+- blz-contentstack-assets.akamaized.net
+- bnetaccount.akamaized.net
+- blzprofile.akamaized.net
+- downloader.battle.net
 - content-ui.battle.net
+- navbar.blizzard.com
+- geo.battle.net
 - blzdist-phx.necdn.leihuo.netease.com
 - blzdist-wow.necdn.leihuo.netease.com
 - blzdist-hs.necdn.leihuo.netease.com

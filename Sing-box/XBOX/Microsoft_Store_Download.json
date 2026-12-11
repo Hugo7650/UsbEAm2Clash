@@ -12,7 +12,10 @@
         "dl.delivery.mp.microsoft.com",
         "tlu.dl.delivery.mp.microsoft.com",
         "fe3cr.delivery.mp.microsoft.com",
-        "packagespc.xboxlive.com"
+        "packagespc.xboxlive.com",
+        "updatepc.xboxlive.com",
+        "reader.sucu.xboxlive.com",
+        "xgpupcapp.gssv-play-prod.xboxlive.com"
       ]
     }
   ]

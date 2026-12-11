@@ -15,6 +15,7 @@ payload:
 - cdn.prod.website-files.com
 - images.ctfassets.net
 - cdn.contentful.com
+- store.hikarifield.co.jp
 - images.ctfassets.net
 - www.paradoxwikis.com
 - forum.paradoxplaza.com
@@ -119,7 +120,8 @@ payload:
 - aowplanetfall.paradoxwikis.com
 - mods.paradoxplaza.com
 - forumcontent.paradoxplaza.com
-- modscontent.paradox-interactive.com
+- api.paradox-interactive.com
+- services.paradoxplaza.com
 - support.paradoxplaza.com
 - assets.zendesk.com
 - ekr.zdassets.com
@@ -127,6 +129,8 @@ payload:
 - paradox.zendesk.com
 - static.zdassets.com
 - theme.zdassets.com
+- account.bandainamcoid.com
+- account-api.bandainamcoid.com
 - legendary.gl
 - bottles.legendary.gl
 - api.legendary.gl

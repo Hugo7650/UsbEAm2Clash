@@ -1,11 +1,5 @@
 payload:
 - gog-cdn.gcdn.co
-- gog-cdn-fastly-cp77.gog.com
-- gog-cdn-fastly.gog.com
-- recommendations-api.gog.com
-- sections.gog.com
-- galaxy-promos.gog.com
-- marketing-sections.gog.com
 - gog-cdn.akamaized.net
 - www.gog.com
 - images.gog.com
@@ -49,3 +43,12 @@ payload:
 - store-static.gog-statics.com
 - static-login.gog-statics.com
 - redeem.gog.com
+- gog-cdn-fastly-cp77.gog.com
+- gog-cdn-fastly.gog.com
+- recommendations-api.gog.com
+- sections.gog.com
+- galaxy-promos.gog.com
+- marketing-sections.gog.com
+- patrons.gog.com
+- sso.gog.com
+- items.gog.com

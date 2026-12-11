@@ -1,10 +1,4 @@
 payload:
-- eu.battle.net
-- us.battle.net
-- kr.battle.net
-- tw.battle.net
-- www.battle.net
-- account.battle.net
 - client-api.arkoselabs.com
 - cdn.arkoselabs.com
 - blizzard-api.arkoselabs.com
@@ -12,3 +6,16 @@ payload:
 - kr.actual.battle.net
 - us.actual.battle.net
 - eu.actual.battle.net
+- battle.net
+- www.battle.net
+- shop.battle.net
+- us.support.blizzard.com
+- tw.support.blizzard.com
+- eu.support.blizzard.com
+- kr.support.blizzard.com
+- images.blz-contentstack.com
+- us.battle.net
+- forums.battle.net
+- eu.battle.net
+- kr.battle.net
+- tw.battle.net

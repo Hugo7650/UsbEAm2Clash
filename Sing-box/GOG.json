@@ -11,7 +11,8 @@
         "maxcdn.bootstrapcdn.com",
         "cdnjs.cloudflare.com",
         "theme.zdassets.com",
-        "gogsupport.zendesk.com"
+        "gogsupport.zendesk.com",
+        "notifications-pusher.gog.com"
       ]
     }
   ]

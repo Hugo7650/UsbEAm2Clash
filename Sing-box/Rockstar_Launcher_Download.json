@@ -4,7 +4,12 @@
     {
       "domain": [
         "gamedownloads.rockstargames.com",
-        "gamedownloads-rockstargames-com.akamaized.net"
+        "signin.rockstargames.com",
+        "prod.cloud.rockstargames.com",
+        "gamedownloads-rockstargames-com.akamaized.net",
+        "media-rockstargames-com.akamaized.net",
+        "videos-rockstargames-com.akamaized.net",
+        "prod-avatars.akamaized.net"
       ]
     }
   ]

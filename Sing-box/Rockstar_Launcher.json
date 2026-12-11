@@ -5,18 +5,19 @@
       "domain": [
         "www.rockstargames.com",
         "graph.rockstargames.com",
+        "s.rsg.sc",
         "store.rockstargames.com",
         "images.ctfassets.net",
-        "media-rockstargames-com.akamaized.net",
-        "videos-rockstargames-com.akamaized.net",
-        "prod.cloud.rockstargames.com",
+        "prod.rglstore.rockstargames.com",
+        "api-rgl.t2gp.take2games.com",
+        "content-rgl-production.t2gp.io",
         "ps-rgl-prod.ros.rockstargames.com",
         "prs-rgl-prod.ros.rockstargames.com",
         "prod.ros.rockstargames.com",
         "auth-rgl-prod.ros.rockstargames.com",
         "rgl-prod.ros.rockstargames.com",
         "app-rgl-prod.ros.rockstargames.com",
-        "rgl.rockstargames.com"
+        "tm-rgl-prod.ros.rockstargames.com"
       ]
     }
   ]
