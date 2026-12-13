@@ -3,13 +3,13 @@
   "rules": [
     {
       "domain": [
-        "gamedownloads.rockstargames.com",
-        "signin.rockstargames.com",
-        "prod.cloud.rockstargames.com",
         "gamedownloads-rockstargames-com.akamaized.net",
         "media-rockstargames-com.akamaized.net",
         "videos-rockstargames-com.akamaized.net",
-        "prod-avatars.akamaized.net"
+        "prod-avatars.akamaized.net",
+        "gamedownloads.rockstargames.com",
+        "signin.rockstargames.com",
+        "prod.cloud.rockstargames.com"
       ]
     }
   ]
